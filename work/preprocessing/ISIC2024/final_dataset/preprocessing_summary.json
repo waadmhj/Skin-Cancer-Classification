@@ -1,0 +1,23 @@
+{
+    "dataset": "ISIC 2024",
+    "total_images": 401059,
+    "processed_images": 401059,
+    "malignant_images": 393,
+    "non_malignant_images": 400666,
+    "total_patients": 1042,
+    "corrupted_images": 0,
+    "exact_duplicates": 0,
+    "excluded_images": 0,
+    "quality_review_candidates": 22352,
+    "black_border_candidates": 8793,
+    "near_duplicate_candidate_pairs": 60,
+    "image_shape": [
+        224,
+        224,
+        3
+    ],
+    "stored_dtype": "uint8",
+    "normalization": "On load",
+    "augmentation": "Training only",
+    "status": "Saved and structurally verified"
+}

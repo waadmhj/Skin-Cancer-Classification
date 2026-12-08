@@ -1,0 +1,10 @@
+# Large data files (over 50 MB) - regenerate from the ISIC 2024 dataset
+work/preprocessing/ISIC2024/final_dataset/preprocessed_metadata.csv
+work/preprocessing/cleaning/integrity_checked.csv
+work/labels_2024.csv
+old work/labels_2024.csv
+work/preprocessing/ISIC2024/cleaning/image_quality_report.csv
+
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/

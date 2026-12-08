@@ -1,0 +1,50 @@
+{
+    "dataset": "ISIC 2024",
+    "total_images": 401059,
+    "cleaning": {
+        "black_border_removal": true,
+        "pixel_threshold": 10,
+        "black_pixel_ratio": 0.95,
+        "minimum_border_width": 2,
+        "crop_margin": 2,
+        "hair_removal": false,
+        "brightness_correction": false,
+        "contrast_enhancement": false,
+        "excluded_images": 0
+    },
+    "resizing": {
+        "target_size": [
+            224,
+            224,
+            3
+        ],
+        "aspect_ratio_preserved": true,
+        "padding": "Median Colour",
+        "upsampling": "Bicubic",
+        "downsampling": "Area"
+    },
+    "normalization": {
+        "stored_dtype": "uint8",
+        "output_dtype": "float32",
+        "formula": "pixel / 255",
+        "output_range": [
+            0,
+            1
+        ],
+        "apply_on_load": true
+    },
+    "augmentation": {
+        "strategy": "Online",
+        "training_only": true,
+        "horizontal_flip_probability": 0.5,
+        "vertical_flip_probability": 0.5,
+        "rotation_angles": [
+            0,
+            90,
+            180,
+            270
+        ]
+    },
+    "patient_level_splitting": "Pending",
+    "random_seed": 42
+}

@@ -1,0 +1,18 @@
+{
+  "n_images": 401059,
+  "n_patients": 1042,
+  "n_malignant": 393,
+  "malignant_pct": 0.098,
+  "n_indeterminate": 114,
+  "images_level1_only_pct": 99.73,
+  "missing_pct": {
+    "age_approx": 0.7,
+    "sex": 2.87,
+    "anatom_site_general": 1.44
+  },
+  "median_image_size_px": 131,
+  "external_test_subset": {
+    "malignant": 393,
+    "benign": 3930
+  }
+}
