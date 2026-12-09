@@ -1,0 +1,68 @@
+{
+  "dataset": "ISIC 2024",
+  "seed": 42,
+  "split_seed": 42,
+  "uses_dnn_lesion_confidence": false,
+  "features": {
+    "original": 39,
+    "engineered": 19,
+    "after_removing_copies": 47,
+    "selected": 20
+  },
+  "split": {
+    "train": {
+      "images": 286472,
+      "patients": 747,
+      "malignant": 282,
+      "% of images": 71.4,
+      "malignant per 1,000 images": 0.98,
+      "patients with malignant": 181
+    },
+    "validation": {
+      "images": 57293,
+      "patients": 148,
+      "malignant": 55,
+      "% of images": 14.3,
+      "malignant per 1,000 images": 0.96,
+      "patients with malignant": 36
+    },
+    "test": {
+      "images": 57294,
+      "patients": 147,
+      "malignant": 56,
+      "% of images": 14.3,
+      "malignant per 1,000 images": 0.98,
+      "patients with malignant": 42
+    }
+  },
+  "validation_check": {
+    "Original (39)": {
+      "ROC-AUC": 0.9254039751,
+      "ROC-AUC low": 0.8882269279,
+      "ROC-AUC high": 0.9584095312,
+      "PR-AUC": 0.0261601477,
+      "pAUC": 0.1441124618,
+      "pAUC low": 0.1163251266,
+      "pAUC high": 0.1708256688
+    },
+    "Original + engineered (58)": {
+      "ROC-AUC": 0.9422094032,
+      "ROC-AUC low": 0.9167213513,
+      "ROC-AUC high": 0.9652288975,
+      "PR-AUC": 0.0421447966,
+      "pAUC": 0.1600649918,
+      "pAUC low": 0.1462416026,
+      "pAUC high": 0.1763392527
+    },
+    "Selected (20)": {
+      "ROC-AUC": 0.9220632193,
+      "ROC-AUC low": 0.8907867431,
+      "ROC-AUC high": 0.955545133,
+      "PR-AUC": 0.037081932,
+      "pAUC": 0.144232217,
+      "pAUC low": 0.1291198622,
+      "pAUC high": 0.1661089333
+    }
+  },
+  "test_split_used_for_evaluation": false
+}

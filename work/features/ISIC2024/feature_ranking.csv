@@ -1,0 +1,59 @@
+feature,group,kind,strength,mutual_info,forest,rank_strength,rank_mutual_info,rank_forest,consensus_rank,status
+hue_patient_z,Engineered: Ugly duckling,engineered,0.8186778368794326,0.011281771517344996,0.016557106065921298,2.0,5.0,1.0,2.6666666666666665,selected
+ugly_duckling_score,Engineered: Ugly duckling,engineered,0.8332374113475176,0.0112122761961716,0.007166092640998862,1.0,6.0,3.0,3.3333333333333335,selected
+tbp_lv_H,Colour of the lesion,original,0.8093639184397163,0.011375988589824804,0.004439093546523609,3.0,4.0,7.0,4.666666666666667,selected
+tbp_lv_minorAxisMM,Size,original,0.623996365248227,0.014117134930993869,0.0063139422681016254,14.0,3.0,5.0,7.333333333333333,selected
+tbp_lv_B,Colour of the lesion,original,0.7257845744680851,0.00580827344338819,0.0034806727855701903,5.0,15.0,9.0,9.666666666666666,selected
+tbp_lv_radial_color_std_max,Colour variation,original,0.6120277482269503,0.008468989450752806,0.006805597944765984,18.0,9.0,4.0,10.333333333333334,selected
+tbp_lv_Hext,Colour of the skin around it,original,0.724301329787234,0.008733025892040391,0.0017137704490764127,6.0,8.0,18.0,10.666666666666666,selected
+contrast_patient_z,Engineered: Ugly duckling,engineered,0.6053709219858157,0.007525598281170498,0.0078038361591456235,20.0,12.0,2.0,11.333333333333334,selected
+site_head_neck,Body site,original,0.6027212765957447,0.0041676155314700515,0.005329183131004818,22.0,17.0,6.0,15.0,selected
+hue_difference,Engineered: C (Colour),engineered,0.638589804964539,0.001662429150870337,0.0031327734490477132,10.0,25.0,11.0,15.333333333333334,selected
+tbp_lv_perimeterMM,Size,original,0.6221100177304965,0.018086630227742817,0.000811610872016281,16.0,1.0,30.0,15.666666666666666,selected
+tbp_lv_Aext,Colour of the skin around it,original,0.652414804964539,0.004702376531597441,0.0011802972322855136,9.0,16.0,24.0,16.333333333333332,selected
+tbp_lv_color_std_mean,Colour variation,original,0.603222695035461,0.008257577030147845,0.0015518704426857061,21.0,11.0,19.0,17.0,selected
+size_x_age,Engineered: D (Diameter),engineered,0.6108439716312057,0.008335926170264796,0.0012185936298799865,19.0,10.0,22.0,17.0,selected
+tbp_lv_Bext,Colour of the skin around it,original,0.6319114361702127,0.0011979336544755137,0.0038475884750544575,12.0,32.0,8.0,17.333333333333332,selected
+tbp_lv_nevi_confidence,AI scores from the TBP system,original,0.6577430851063829,0.0021504440861993546,0.001212630532156219,8.0,23.0,23.0,18.0,selected
+colour_var_patient_z,Engineered: Ugly duckling,engineered,0.6233626773049645,0.00927205464164882,0.00014749843035644083,15.0,7.0,35.0,19.0,selected
+tbp_lv_deltaLBnorm,Colour contrast (lesion vs skin),original,0.5412214539007092,0.007368390452758278,0.0022227676533973797,31.0,13.0,15.0,19.666666666666668,selected
+tbp_lv_deltaB,Colour contrast (lesion vs skin),original,0.7527975177304964,0.00724890009920387,-0.0002267013847652674,4.0,14.0,41.0,19.666666666666668,selected
+tbp_lv_stdLExt,Colour variation,original,0.681064804964539,0.002891731333932279,0.0004730378022455091,7.0,20.0,33.0,20.0,selected
+tbp_lv_stdL,Colour variation,original,0.5597513297872341,0.001605239723399543,0.0028145301657612753,27.0,26.0,12.0,21.666666666666668,"kept, not selected"
+size_patient_z,Engineered: Ugly duckling,engineered,0.613249024822695,0.01764844814013833,-0.0012597268069433436,17.0,2.0,46.0,21.666666666666668,"kept, not selected"
+chroma_difference,Engineered: C (Colour),engineered,0.6270414007092199,0.0019320140209047043,0.0009161541399377823,13.0,24.0,29.0,22.0,"kept, not selected"
+nevi_conf_patient_z,Engineered: Ugly duckling,engineered,0.5810563829787234,0.0023395125527504446,0.0012324874693668535,23.0,22.0,21.0,22.0,"kept, not selected"
+tbp_lv_symm_2axis,Shape and border,original,0.5250011524822695,0.0032096794103224635,0.0022797250076192375,35.0,19.0,14.0,22.666666666666668,"kept, not selected"
+tbp_lv_A,Colour of the lesion,original,0.6364083333333332,0.004142724602183234,-0.0003226661930768667,11.0,18.0,44.0,24.333333333333332,"kept, not selected"
+colour_contrast,Engineered: C (Colour),engineered,0.5794313829787234,0.0010899469750127455,0.00100975907394385,24.0,33.0,27.0,28.0,"kept, not selected"
+tbp_lv_norm_border,Shape and border,original,0.5516330673758865,0.0,0.003469221520932704,28.0,46.0,10.0,28.0,"kept, not selected"
+tbp_lv_symm_2axis_angle,Shape and border,original,0.5090215425531914,0.0015667908366248096,0.0017337512798804688,43.0,27.0,17.0,29.0,"kept, not selected"
+eccentricity_patient_z,Engineered: Ugly duckling,engineered,0.5634437943262411,0.0,0.0019970533967896315,26.0,46.0,16.0,29.333333333333332,"kept, not selected"
+tbp_lv_area_perim_ratio,Shape and border,original,0.534202304964539,0.0023702078788795378,0.0003449140961407619,33.0,21.0,34.0,29.333333333333332,"kept, not selected"
+age_approx,Demographics,original,0.547909485815603,0.001433369537444551,0.0007568009635854431,29.0,29.0,31.0,29.666666666666668,"kept, not selected"
+tbp_lv_deltaA,Colour contrast (lesion vs skin),original,0.5072057624113475,0.0009937103507127176,0.0028108823608934187,44.0,34.0,13.0,30.333333333333332,"kept, not selected"
+asymmetry_patient_z,Engineered: Ugly duckling,engineered,0.5218625,0.001363313698668045,0.001169521566667453,36.0,31.0,25.0,30.666666666666668,"kept, not selected"
+tbp_lv_C,Colour of the lesion,original,0.5708908687943263,0.0013660554966541394,-0.00023732108937433893,25.0,30.0,42.0,32.333333333333336,"kept, not selected"
+axis_ratio,Engineered: B (Border),engineered,0.541672695035461,0.001525246050967377,-0.0002899554897538792,30.0,28.0,43.0,33.666666666666664,"kept, not selected"
+tbp_lv_Cext,Colour of the skin around it,original,0.509549645390071,0.0005488513290898833,0.0011002184875643192,40.0,36.0,26.0,34.0,"kept, not selected"
+border_patient_z,Engineered: Ugly duckling,engineered,0.5027623226950354,0.0007839601960573095,0.0013060058174567308,47.0,35.0,20.0,34.0,"kept, not selected"
+site_lower_extremity,Body site,original,0.5323053191489362,0.0001600811306068945,0.00013772379990979465,34.0,40.0,36.0,36.666666666666664,"kept, not selected"
+site_anterior_torso,Body site,original,0.5147303191489362,3.57719964939017e-05,0.00011613009867183313,38.0,41.0,37.0,38.666666666666664,"kept, not selected"
+sex_male,Demographics,original,0.5071157801418439,6.482062543319844e-06,0.0009307033282713503,45.0,44.0,28.0,39.0,"kept, not selected"
+tbp_lv_Lext,Colour of the skin around it,original,0.5126781028368794,0.0,0.000595873778825314,39.0,46.0,32.0,39.0,"kept, not selected"
+site_unknown,Body site,original,0.5093,0.0002592085629127758,-5.411716637112226e-07,42.0,38.0,38.0,39.333333333333336,"kept, not selected"
+site_posterior_torso,Body site,original,0.5369748226950355,0.0001882358775386582,-0.001609214364483602,32.0,39.0,47.0,39.333333333333336,"kept, not selected"
+lightness_variation_ratio,Engineered: C (Colour),engineered,0.5171712765957446,0.0005118467582770903,-0.0006707641935623195,37.0,37.0,45.0,39.666666666666664,"kept, not selected"
+site_upper_extremity,Body site,original,0.5094108156028369,1.7344257303330418e-05,-0.00013662775020066115,41.0,42.0,40.0,41.0,"kept, not selected"
+sex_unknown,Demographics,original,0.5039656028368794,1.331356913571646e-05,-6.108116741961507e-06,46.0,43.0,39.0,42.666666666666664,"kept, not selected"
+clin_size_long_diam_mm,Size,original,,,,,,,,removed (near-copy)
+tbp_lv_areaMM2,Size,original,,,,,,,,removed (near-copy)
+tbp_lv_L,Colour of the lesion,original,,,,,,,,removed (near-copy)
+tbp_lv_deltaL,Colour contrast (lesion vs skin),original,,,,,,,,removed (near-copy)
+tbp_lv_deltaLB,Colour contrast (lesion vs skin),original,,,,,,,,removed (near-copy)
+tbp_lv_norm_color,Colour variation,original,,,,,,,,removed (near-copy)
+tbp_lv_eccentricity,Shape and border,original,,,,,,,,removed (near-copy)
+border_irregularity,Engineered: B (Border),engineered,,,,,,,,removed (near-copy)
+compactness,Engineered: B (Border),engineered,,,,,,,,removed (near-copy)
+asymmetry_x_border,Engineered: A (Asymmetry),engineered,,,,,,,,removed (near-copy)
+log_area,Engineered: D (Diameter),engineered,,,,,,,,removed (near-copy)
