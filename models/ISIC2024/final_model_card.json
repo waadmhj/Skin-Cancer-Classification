@@ -1,0 +1,28 @@
+{
+  "model": "LightGBM (tuned)",
+  "input": "20 tabular features (selected_features.json)",
+  "trained on": "286,472 training images (282 malignant), test split not used",
+  "class imbalance": "undersampling + bagging (3 bags)",
+  "settings": {
+    "LightGBM (tuned)": {
+      "ratio": 10,
+      "n_estimators": 350,
+      "learning_rate": 0.04134700676652491,
+      "num_leaves": 51,
+      "min_child_samples": 11,
+      "subsample": 0.7518043276578563,
+      "colsample_bytree": 0.6689063746810019,
+      "reg_lambda": 0.0023009505570821286
+    }
+  },
+  "threshold": 0.929815130274512,
+  "threshold rule": "recall >= 80% on validation",
+  "scores": {
+    "CV pAUC": 0.1643,
+    "validation pAUC": 0.1692,
+    "validation ROC-AUC": 0.9576,
+    "validation recall": 0.8,
+    "validation FPR": 0.0673
+  },
+  "how to use": "joblib.load('final_model.joblib') and final_risk(package, X) from step 4"
+}

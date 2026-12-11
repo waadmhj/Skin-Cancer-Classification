@@ -1,0 +1,39 @@
+{
+  "best_ratio": 10,
+  "n_bags": 3,
+  "n_trials": 40,
+  "seed": 42,
+  "tuned_settings": {
+    "LightGBM": {
+      "ratio": 10,
+      "n_estimators": 350,
+      "learning_rate": 0.04134700676652491,
+      "num_leaves": 51,
+      "min_child_samples": 11,
+      "subsample": 0.7518043276578563,
+      "colsample_bytree": 0.6689063746810019,
+      "reg_lambda": 0.0023009505570821286
+    },
+    "XGBoost": {
+      "ratio": 10,
+      "n_estimators": 450,
+      "learning_rate": 0.01940121738078889,
+      "max_depth": 6,
+      "min_child_weight": 1.024808071046278,
+      "subsample": 0.6767880291584927,
+      "colsample_bytree": 0.6503671365698227,
+      "reg_lambda": 0.3393636291398181
+    }
+  },
+  "cv_pauc": {
+    "Logistic Regression (base)": 0.1339,
+    "Random Forest": 0.1469,
+    "LightGBM": 0.148,
+    "XGBoost": 0.1504,
+    "LightGBM (undersampled)": 0.1636,
+    "LightGBM (tuned)": 0.1643,
+    "XGBoost (undersampled)": 0.1594,
+    "XGBoost (tuned)": 0.1637,
+    "Ensemble (LightGBM + XGBoost)": 0.1644
+  }
+}
