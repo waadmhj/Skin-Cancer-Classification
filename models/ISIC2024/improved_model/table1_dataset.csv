@@ -1,0 +1,5 @@
+,lesions,patients,malignant,malignant %,lesions per patient
+train,286472,747,282,0.098,383
+validation,57293,148,55,0.096,387
+test,57294,147,56,0.098,390
+all,401059,1042,393,0.098,385

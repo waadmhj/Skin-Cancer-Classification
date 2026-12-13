@@ -1,0 +1,13 @@
+kind,group,n,in_the_20,examples
+"table, original",Demographics,1,0,age_approx
+"table, original",Size,4,2,"clin_size_long_diam_mm, tbp_lv_areaMM2, tbp_lv_perimeterMM, ..."
+"table, original",Colour of the lesion,5,2,"tbp_lv_A, tbp_lv_B, tbp_lv_C, ..."
+"table, original",Colour of the skin around it,5,3,"tbp_lv_Aext, tbp_lv_Bext, tbp_lv_Cext, ..."
+"table, original",Colour contrast (lesion vs skin),5,2,"tbp_lv_deltaA, tbp_lv_deltaB, tbp_lv_deltaL, ..."
+"table, original",Colour variation,5,3,"tbp_lv_stdL, tbp_lv_stdLExt, tbp_lv_color_std_mean, ..."
+"table, original",Shape and border,5,0,"tbp_lv_area_perim_ratio, tbp_lv_eccentricity, tbp_lv_norm_border, ..."
+"table, original",AI scores from the TBP system,1,1,tbp_lv_nevi_confidence
+"table, original",Sex and body site,8,1,"sex_male, site_head_neck, ..."
+"table, engineered",Shape and colour ratios,10,2,"compactness, axis_ratio, ..."
+"table, engineered",Ugly duckling (z-score inside patient),9,4,"hue_patient_z, ugly_duckling_score"
+image,"Image measurements (shape, colour, border, texture, hair)",35,0,"img_mask_area, img_deltaE_mean, ..."

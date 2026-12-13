@@ -45,6 +45,6 @@
             270
         ]
     },
-    "patient_level_splitting": "Pending",
+    "patient_level_splitting": "Done in feature_extraction.ipynb: StratifiedGroupKFold by patient, seed 42, saved in data/ISIC2024/splits_patient_level.csv",
     "random_seed": 42
 }

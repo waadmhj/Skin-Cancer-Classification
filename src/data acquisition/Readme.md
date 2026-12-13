@@ -1,9 +1,8 @@
-	
-data_analysis.ipynb: 
-    •	Dataset Collection
-	•	Data Understanding
-	•	Data Description
+data_collection.ipynb:
+	•	Dataset Collection (download, check the files, image sizes)
 
 data_analysis.ipynb:
-    •	Exploratory Data Analysis (EDA)
+	•	Data Understanding
+	•	Data Description
+	•	Exploratory Data Analysis (EDA)
 	•	Class Distribution Analysis

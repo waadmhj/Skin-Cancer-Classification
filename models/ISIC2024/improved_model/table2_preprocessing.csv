@@ -1,0 +1,12 @@
+step,what we did,why
+Data,"ISIC 2024: 401,059 lesions, 1,042 patients, 393 malignant (0.10%).",Very rare positive class
+Label,"target = 1 malignant, 0 benign.",Binary task
+Columns used,"Age, sex, body site, numeric 3D-TBP measurements (size, colour, shape, border, nevus confidence).",Same as the project
+Columns not used,"Diagnosis columns, tbp_lv_dnn_lesion_confidence, raw image pixels.",No label leakage
+Categorical,Sex: male + unknown. Body site: 5 one-hot + unknown.,Numbers for the model
+Missing values,Median of the TRAIN lesions.,Nothing from validation or test
+Scaling,No scaling.,Tree models do not need it
+Images,"Black-border crop, resize 224 x 224, lesion mask, 35 measurements (image_features.ipynb).",Same preprocessing as the project
+Split,Patient-level split of the report; 5 CV folds by patient inside train.,A patient is in one part only
+Imbalance,"Train only: each bag = all malignant + 10x random benign, 3 bags x 3 seeds, mean risk.",Same as the project
+Patient features,"Patient z-scores (ugly duckling) are computed inside the same patient, no label.",All lesions of a patient are in one split

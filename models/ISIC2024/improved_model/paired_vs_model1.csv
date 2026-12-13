@@ -1,0 +1,2 @@
+feature_set,cv_diff,folds_better,val_diff,val_diff_ci_low,val_diff_ci_high,val_difference_proven
+2. 20 table + images (35),-0.00115681465143046,1/5,-0.004921433446186338,-0.011038950655677577,0.0005616845565877719,no

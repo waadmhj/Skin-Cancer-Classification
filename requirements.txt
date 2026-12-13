@@ -1,0 +1,23 @@
+# Python packages used by the notebooks (Google Colab already has most of them)
+numpy
+pandas
+scipy
+scikit-learn>=1.2
+matplotlib>=3.5
+seaborn
+lightgbm
+xgboost
+optuna
+shap
+joblib
+ipython
+pillow
+opencv-python-headless
+scikit-image
+ImageHash
+faiss-cpu
+h5py
+tqdm
+# only for src/image features/image_features.ipynb (needs a GPU)
+torch
+timm
